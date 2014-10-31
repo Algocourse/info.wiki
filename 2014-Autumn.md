@@ -14,6 +14,9 @@
 * Динамика на подстроках.
 * Задача о рюкзаке с ограничениями на вес элементов.
 * Примеры задач.
+* [Задачи на применение бинарного поиска по ответу.](http://informatics.mccme.ru/mod/statements/view3.php?id=1966&chapterid=1923)
+* [Задачи на тему: Одномерная динамика](http://informatics.mccme.ru/mod/statements/view.php?id=654)
+* [Задачи на тему: Двумерная динамика](http://informatics.mccme.ru/mod/statements/view.php?id=656)
 
 ### Занятие 4. 24 октября 2014.
 * Бинарная куча.
