@@ -15,6 +15,7 @@
 * [Задачи на дп на подстроках.](http://informatics.mccme.ru/mod/statements/view.php?id=1480)
 * [Задачи на рюкзак.](http://informatics.mccme.ru/mod/statements/view.php?id=813)
 * [Задачи на применение бинарного поиска по ответу.](http://informatics.mccme.ru/mod/statements/view3.php?id=1966&chapterid=1923)
+* [Задача на 2 указателя](http://codeforces.ru/problemset/problem/253/B)
 
 ### 21 ноября 2014. Занятие не состоится в связи с тем, что мы находимся на сборах.
 
