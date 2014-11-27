@@ -11,6 +11,9 @@
 * Задача о рюкзаке с ограничениями на вес элементов.
 * Бинарный поиск. Бинарный поиск по ответу.
 * 2 указателя.
+* [Задача на поиск наибольшей общей подпоследовательсноти.](http://informatics.mccme.ru/mod/statements/view.php?id=766)
+* [Задачи на рюкзак.](http://informatics.mccme.ru/mod/statements/view.php?id=813)
+* [Задачи на дп на подстроках.](http://informatics.mccme.ru/mod/statements/view.php?id=1480)
 * [Задачи на применение бинарного поиска по ответу.](http://informatics.mccme.ru/mod/statements/view3.php?id=1966&chapterid=1923)
 
 ### 21 ноября 2014. Занятие не состоится в связи с тем, что мы находимся на сборах.
