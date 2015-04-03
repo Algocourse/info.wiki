@@ -10,7 +10,7 @@
 * Дерево DFS-а.
 * Двудольный граф. [Разбиение графа на две доли.](http://informatics.mccme.ru/mod/statements/view3.php?id=256&chapterid=165#1)
 * [Топологическая сортировка.](http://informatics.mccme.ru/mod/statements/view3.php?id=256&chapterid=166#1)
-* BFS на таблицах.
+* [BFS на таблицах.](http://informatics.mccme.ru/mod/statements/view3.php?id=255&chapterid=161#1)
 * Поиск ориентированных циклов.
 
 ### Занятие 4. 27 марта 2015.
