@@ -9,7 +9,7 @@
 * Применение BFS и DFS.
 * Дерево DFS-а.
 * Двудольный граф. [Разбиение графа на две доли.](http://informatics.mccme.ru/mod/statements/view3.php?id=256&chapterid=165#1)
-* Топологическая сортировка.
+* [Топологическая сортировка.](http://informatics.mccme.ru/mod/statements/view3.php?id=256&chapterid=166#1)
 * BFS на таблицах.
 * Поиск ориентированных циклов.
 
