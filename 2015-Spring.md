@@ -7,6 +7,7 @@
 
 ### Занятие 8. 8 мая 2015.
 http://e-maxx.ru/algo/mst_kruskal_with_dsu
+http://e-maxx.ru/algo/mst_prim
 
 ### Занятие 7. 24 апреля 2015.
 * Поиск кратчайшего пути во взвешенном графе с неотрицательными весамм. [Алгоритм](http://e-maxx.ru/algo/dijkstra_sparse) Дейкстры.
