@@ -6,8 +6,11 @@
 * Аудитория - В-416
 
 ### Занятие 8. 8 мая 2015.
-* http://e-maxx.ru/algo/mst_kruskal_with_dsu
-* http://e-maxx.ru/algo/mst_prim
+* Система непересекающихся множеств(СНМ, DSU).
+* Построение минимального остовного дерева.
+* [Алгоритм](http://e-maxx.ru/algo/mst_kruskal_with_dsu) Крускала.
+* [Алгоритм](http://e-maxx.ru/algo/mst_prim) Прима.
+* Задачи на построение минимального остовного дерева. [Тренировка 1](http://informatics.mccme.ru/mod/statements/view.php?id=567) и [тренировка 2](http://informatics.mccme.ru/mod/statements/view.php?id=261).
 
 ### Занятие 7. 24 апреля 2015.
 * Поиск кратчайшего пути во взвешенном графе с неотрицательными весамм. [Алгоритм](http://e-maxx.ru/algo/dijkstra_sparse) Дейкстры.
