@@ -13,6 +13,7 @@
 * Дерево отрезков (Segment Tree).
 * Пример ДО с операциями: добавление к элементу, сумма на отрезке.
 * Пример ДО с операциями: добавление на отрезке, значение в точке.
+* Задача [поиска LCA](http://www.e-olimp.com/ru/problems/2318).
 * Задача на применение [Sparse Table](http://informatics.mccme.ru/mod/statements/view3.php?id=597&chapterid=752).
 * Задача на применение [ДО](http://www.e-olimp.com/ru/problems/2941).
 
