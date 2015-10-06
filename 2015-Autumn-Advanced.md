@@ -22,4 +22,8 @@
 * [Задача 1.](http://codeforces.com/problemset/problem/551/D)
 * [Задача 2.](http://codeforces.com/problemset/problem/514/E)
 * Задачи сложные, но решаемые, при решении использовать возведение матрицы в степень. Можно пользоваться разбором (секция разбор задачи находится в правом нижнем углу в разделе "материалы соревнования")
-
+* Т.к. динамическое программирование - очень важная тема, то предлагаем порешать следующие относительно простые задачки.
+* [Задача 3.](http://codeforces.com/problemset/problem/375/B)
+* [Задача 4.](http://codeforces.com/problemset/problem/294/B)
+* [Задача 5.](http://codeforces.com/problemset/problem/148/D)
+* [Задача 6.](http://codeforces.com/problemset/problem/255/C)
