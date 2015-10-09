@@ -1,6 +1,6 @@
 # Ссылка для регистрации на 1/4 ACM ICPC
 
-* https://docs.google.com/forms/d/1LV0jUWMaZGzVTXdh1qc9fzL8yS9O-drY0lW6gNC0XSw/viewform
+* [Ссылка на google doc](https://docs.google.com/forms/d/1LV0jUWMaZGzVTXdh1qc9fzL8yS9O-drY0lW6gNC0XSw/viewform)
 
 **Занятия базовой группы проходят по пятницам в аудитории Г-402. Время: 16:15**
 
