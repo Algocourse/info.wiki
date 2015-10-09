@@ -14,7 +14,7 @@
 * Все задачи на реализацию алгоритмов
 * Поиск в глубину. [Задачи.](http://informatics.mccme.ru/mod/statements/view.php?id=256)
 * Поиск в ширину. [Задачи.](http://informatics.mccme.ru/mod/statements/view.php?id=255)
-* [Задачи D и E.](http://informatics.mccme.ru/mod/statements/view.php?id=241)
+* Строки. [Задачи D и E.](http://informatics.mccme.ru/mod/statements/view.php?id=241)
 
 ### Занятие 1. 2 октября 2015.
 * Быстрое возведение в степень.
