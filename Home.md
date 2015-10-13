@@ -1,6 +1,6 @@
 # [Олимпиада мифи 2015](https://github.com/Algocourse/info/wiki/%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B0%D0%B4%D0%B0-%D0%BC%D0%B8%D1%84%D0%B8-2015)
 
-**Регистрация на 1/4 ACM ICPC
+**Регистрация на 1/4 ACM ICPC**
 
 * [Ссылка на google doc](https://docs.google.com/forms/d/1LV0jUWMaZGzVTXdh1qc9fzL8yS9O-drY0lW6gNC0XSw/viewform)
 
