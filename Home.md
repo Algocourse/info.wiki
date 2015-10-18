@@ -1,9 +1,3 @@
-# [Кубок НИЯУ МИФИ 2015](https://github.com/Algocourse/info/wiki/%D0%9A%D1%83%D0%B1%D0%BE%D0%BA-%D0%9D%D0%98%D0%AF%D0%A3-%D0%9C%D0%98%D0%A4%D0%98-2015)
-
-**Регистрация на 1/4 ACM ICPC**
-
-* [Ссылка на google doc](https://docs.google.com/forms/d/1LV0jUWMaZGzVTXdh1qc9fzL8yS9O-drY0lW6gNC0XSw/viewform)
-
 **Занятия базовой группы проходят по пятницам в аудитории Г-402. Время: 16:15**
 
 **Занятия продвинутой группы проходят по пятницам в аудитории В-416. Время: 16:15**
