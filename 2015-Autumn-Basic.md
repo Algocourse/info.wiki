@@ -8,7 +8,7 @@
 * Бинарный поиск.
 * Бинарный поиск по ответу.
 * Динамическое программирование. Идея. Простые задачи.
-**Дополнительные материалы:
+**Дополнительные материалы:**
 * [Лекция Михаила Густокашина про бинарный поиск](http://informatics.mccme.ru/file.php/3/binary-search.pdf)
 * [Задачи на бинарный поиск](http://informatics.mccme.ru/mod/statements/view.php?id=192)
 * [Задача на бинарный поиск по ответу](http://informatics.mccme.ru/mod/statements/view.php?id=1966)
