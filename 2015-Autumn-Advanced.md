@@ -12,7 +12,7 @@
 * [Задача](http://codeforces.com/problemset/problem/514/C?locale=ru)
 
 ### Занятие 5. 30 октября 2015.
-* Базовые строковые алгоритмы: префикс-функция.
+* Базовые строковые алгоритмы: [префикс-функция](http://e-maxx.ru/algo/prefix_function).
 * [Задачи](http://informatics.mccme.ru/mod/statements/view.php?id=241)
 
 ### Занятие 4. 23 октября 2015.
