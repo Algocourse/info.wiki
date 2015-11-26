@@ -9,8 +9,8 @@
 ### Занятие 9. 27 ноября 2015.
 * Динамика на бит-масках.
 * Задача коммивояжера.
-* [Кефа и блюда](http://codeforces.com/problemset/problem/580/D)
-* [Подготовка олимпиады](http://codeforces.com/problemset/problem/550/B)
+* [Кефа и блюда](http://codeforces.com/problemset/problem/580/D).
+* [Подготовка олимпиады](http://codeforces.com/problemset/problem/550/B).
 * Задача о замощение паркета доминошками.
 
 ### Занятие 8. 20 ноября 2015.
