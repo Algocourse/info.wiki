@@ -8,7 +8,7 @@
 
 ### Занятие 9. 27 ноября 2015.
 * Динамика на бит-масках.
-* Задача коммивояжера.
+* [Задача коммивояжера](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DPL_2_A).
 * [Кефа и блюда](http://codeforces.com/problemset/problem/580/D).
 * [Подготовка олимпиады](http://codeforces.com/problemset/problem/550/B).
 * Динамика по профилю.
