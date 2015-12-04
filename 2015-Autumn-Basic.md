@@ -16,7 +16,7 @@
 ### Занятие 5. 23 октября 2015.
 * Бинарная куча.
 * Сортировка слиянием(MergeSort).
-* Поиск числа инверсий.
+* [Поиск числа инверсий.](http://www.spoj.com/problems/INVCNT/)
 * [Задачи на реализацию кучи.](http://informatics.mccme.ru/mod/statements/view3.php?id=1234&chapterid=1164)
 
 ### Занятие 4. 16 октября 2015.
