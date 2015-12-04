@@ -9,7 +9,8 @@
 ### Занятие 10. 4 декабря 2015.
 * Динамика по профилю.
 * Задача о замощении паркета доминошками.
-* [Симпатичные узоры](http://informatics.mccme.ru/mod/statements/view.php?id=477)
+* [Симпатичные узоры](http://informatics.mccme.ru/mod/statements/view.php?id=477).
+* [Замощение паркета](http://informatics.mccme.ru//mod/statements/view3.php?chapterid=3910&run_id=1766r372).
 
 ### Занятие 9. 27 ноября 2015.
 * Динамика на бит-масках.
