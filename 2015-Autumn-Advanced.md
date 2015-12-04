@@ -11,10 +11,11 @@
 * Задача о замощении паркета доминошками.
 * [Симпатичные узоры](http://informatics.mccme.ru/mod/statements/view.php?id=477).
 * [Замощение паркета](http://informatics.mccme.ru//mod/statements/view3.php?chapterid=3910&run_id=1766r372).
+
 **Основы динамического программирования**
-* [Раз](http://informatics.mccme.ru/mod/statements/view.php?id=649)
-* [Два](http://informatics.mccme.ru/mod/statements/view.php?id=649)
-* [Три](http://informatics.mccme.ru/mod/statements/view.php?id=649)
+* [Раз](http://informatics.mccme.ru/mod/statements/view.php?id=649).
+* [Два](http://informatics.mccme.ru/mod/statements/view.php?id=649).
+* [Три](http://informatics.mccme.ru/mod/statements/view.php?id=649).
 
 ### Занятие 9. 27 ноября 2015.
 * Динамика на бит-масках.
