@@ -14,8 +14,8 @@
 
 **Основы динамического программирования**
 * [Раз](http://informatics.mccme.ru/mod/statements/view.php?id=649).
-* [Два](http://informatics.mccme.ru/mod/statements/view.php?id=649).
-* [Три](http://informatics.mccme.ru/mod/statements/view.php?id=649).
+* [Два](http://informatics.mccme.ru/mod/statements/view.php?id=654).
+* [Три](http://informatics.mccme.ru/mod/statements/view.php?id=656).
 
 ### Занятие 9. 27 ноября 2015.
 * Динамика на бит-масках.
