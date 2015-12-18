@@ -12,6 +12,7 @@
 * [Тренировка 2.](http://codeforces.ru/gym/100166)
 * Задачи на Дейкстру - задача F и G из второй тренировки.
 * Задача [Транспортировка](http://informatics.mccme.ru/mod/statements/view3.php?id=193&chapterid=1967).
+* Задача [Короткий путь](http://codeforces.com/gym/100812/problem/G).
 
 **Опционально:**
 * Поиск кратчайшего пути во взвешенном графе с отрицательными ребрами. [Алгоритм](http://e-maxx.ru/algo/ford_bellman) Форда-Беллмана.
