@@ -1,9 +1,6 @@
-**Занятия базовой группы завершились.**
+**Дата начала и аудитория проведения весенних занятий продвинутой группы уточняются.**
 
-**Занятия продвинутой группы проходят по пятницам в аудитории В-416. Время: 16:15**
-
-* [2015 год. Осень. Базовый курс.](https://github.com/Algocourse/info/wiki/2015-Autumn-Basic)
-* [2015 год. Осень. Продвинутый курс.](https://github.com/Algocourse/info/wiki/2015-Autumn-Advanced)
+* [2016 год. Весна. Продвинутый курс.](https://github.com/Algocourse/info/wiki/2016-Spring-Advanced)
 
 ### Планы на 2015-16 уч.год:
 * Классические вопросы алгоритмики: вычисление сложности, О-нотация.
@@ -18,6 +15,8 @@
 ### Архив
 * [2014 год. Осень.](https://github.com/Algocourse/info/wiki/2014-Autumn) 
 * [2015 год. Весна.](https://github.com/Algocourse/info/wiki/2015-Spring) 
+* [2015 год. Базовая группа. Осень.](https://github.com/Algocourse/info/wiki/2015-Autumn-Basic)
+* [2015 год. Продвинутая группа. Осень.](https://github.com/Algocourse/info/wiki/2015-Autumn-Advanced)
 
 ### Прочая информация
 1. Адреса для связи bvm.sut@yandex.ru и elshiko94@gmail.com
