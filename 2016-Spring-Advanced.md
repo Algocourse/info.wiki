@@ -13,7 +13,7 @@
 * Минимальное остовное дерево. Алгоритмы построения.
 * Алгоритм [Прима](http://e-maxx.ru/algo/mst_prim).
 * Алгоритм [Крускала](http://e-maxx.ru/algo/mst_kruskal_with_dsu).
-* Задачи будут добавлены позже.
+* Комплект задач [#1](http://informatics.mccme.ru/mod/statements/view.php?id=261) и [#2](http://informatics.mccme.ru/mod/statements/view.php?id=567).
 
 ### Занятие 2. 26 февраля 2016.
 * Нахождение кратчайших путей между всеми парами вершин. [Алгоритм](http://e-maxx.ru/algo/floyd_warshall_algorithm) Флойда-Уоршелла.
