@@ -20,6 +20,7 @@
 * Задача на применение [ДО](http://www.e-olimp.com/ru/problems/2941).
 * [Кефа и часы](http://codeforces.com/problemset/problem/580/E).
 * [Простое задание](http://codeforces.com/contest/558/problem/E).
+* Тренировки СПБГУ на ДО: [#1](http://codeforces.com/gym/100249), [#2](http://codeforces.com/gym/100093), [#3](http://codeforces.com/gym/100094).
 
 ### Занятие 3. 4 марта 2016.
 * [Система непересекающихся множеств](http://e-maxx.ru/algo/dsu) (СНМ, DSU). Эвристики, используемые при реализации.
