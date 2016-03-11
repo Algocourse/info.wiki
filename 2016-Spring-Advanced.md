@@ -18,6 +18,7 @@
 * Иные модификации.
 * [Материалы](http://e-maxx.ru/algo/segment_tree).
 * Задача на применение [ДО](http://www.e-olimp.com/ru/problems/2941).
+* [Кефа и часы](http://codeforces.com/problemset/problem/580/E).
 * [Простое задание](http://codeforces.com/contest/558/problem/E).
 
 ### Занятие 3. 4 марта 2016.
