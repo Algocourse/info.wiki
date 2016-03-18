@@ -12,6 +12,7 @@
 ### Занятие 5. 18 марта 2016.
 * Sparce table.
 * [Задача А](http://informatics.mccme.ru/mod/statements/view.php?id=597)
+* Решаем контест [Codeforces Educational Round 3](http://codeforces.com/contest/609)
 
 ### Занятие 4. 11 марта 2016.
 * Задача нахождения суммы на отрезке. Частичные суммы.
