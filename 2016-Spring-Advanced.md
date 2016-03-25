@@ -13,6 +13,7 @@
 * Игра "Ним".
 * Теория Шпрага-Гранди.
 * Тренировка [#1](http://codeforces.com/gym/100416), [#2](http://codeforces.com/gym/100426).
+* [Девочка и игра](http://codeforces.com/problemset/problem/276/B).
 
 ### Занятие 5. 18 марта 2016.
 * Sparce table.
