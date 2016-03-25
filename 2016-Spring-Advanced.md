@@ -16,6 +16,7 @@
 * [Девочка и игра](http://codeforces.com/problemset/problem/276/B).
 * [Победи или замерзни](http://www.codeforces.com/problemset/problem/150/A).
 * [Много игр](http://codeforces.com/problemset/problem/455/B).
+* [Задачка на функцию Шпрага-Гранди](http://codeforces.com/contest/603/problem/C).
 
 ### Занятие 5. 18 марта 2016.
 * Sparce table.
