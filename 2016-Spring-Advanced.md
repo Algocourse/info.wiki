@@ -14,6 +14,7 @@
 * Теория Шпрага-Гранди.
 * Тренировка [#1](http://codeforces.com/gym/100416), [#2](http://codeforces.com/gym/100426).
 * [Девочка и игра](http://codeforces.com/problemset/problem/276/B).
+* [Победи или замерзни](http://www.codeforces.com/problemset/problem/150/A).
 * [Много игр](http://codeforces.com/problemset/problem/455/B).
 
 ### Занятие 5. 18 марта 2016.
