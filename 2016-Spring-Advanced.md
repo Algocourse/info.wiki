@@ -12,6 +12,7 @@
 * Наименьший общий предок.
 * [Метод двоичного подъёма](http://e-maxx.ru/algo/lca_simpler).
 * [Задача на реализацию](http://informatics.mccme.ru/moodle/mod/statements/view.php?chapterid=111796).
+* [Задача с переподвешиванием](http://informatics.mccme.ru/moodle/mod/statements/view.php?chapterid=111711).
 * [Задача E](http://codeforces.com/contest/609).
 
 ### Занятие 6. 25 марта 2016.
