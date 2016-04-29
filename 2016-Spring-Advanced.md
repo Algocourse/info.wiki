@@ -11,7 +11,7 @@
 ### Занятие 11. 29 апреля 2016.
 * Декартово дерево.
 * Неявное декартово дерево.
-* Набор задач [#](http://informatics.mccme.ru/mod/statements/view3.php?id=1974&chapterid=2781).
+* Набор задач [#1](http://informatics.mccme.ru/mod/statements/view3.php?id=1974&chapterid=2781).
 
 ### Занятие 10. 22 апреля 2016.
 * Не состоится по причине здоровья.
