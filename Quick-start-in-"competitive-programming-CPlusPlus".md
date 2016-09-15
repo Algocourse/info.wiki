@@ -11,4 +11,4 @@
 7. [Массивы](http://informatics.mccme.ru/mod/book/view.php?id=559) и [многомерные массивы](http://informatics.mccme.ru/mod/book/view.php?id=560).
 8. [Функции](http://informatics.mccme.ru/mod/book/view.php?id=563).
 
-Возможно, будет
+Ссылки на сайты с документацией: http://www.cplusplus.com/ и http://en.cppreference.com/w/ .
