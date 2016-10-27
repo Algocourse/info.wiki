@@ -13,6 +13,7 @@
 * [Бинарный поиск 2](http://informatics.mccme.ru/mod/statements/view3.php?id=192&chapterid=4)
 * [Бинарный поиск по ответу 1](http://informatics.mccme.ru/mod/statements/view3.php?id=1966&chapterid=1)
 * Реализовать вычисление последовательности Фибоначчи по модулю при помощи бинарного возведения матрицы в степень. Провести тесты, взяв в качестве базового решения подход на основе динамического программирования. 
+* Тренировочный [контест #2](http://codeforces.com/group/EoN1ARqxJp/contest/209655).
 
 ## Занятие 4. 20 октября 2016.
 * Разбор некоторых задач с контеста на тему "Сортировка".
@@ -22,7 +23,7 @@
 ### Задание:
 * [Набор задач](http://informatics.mccme.ru/mod/statements/view3.php?id=1234&chapterid=1164) на тему "Бинарная куча"
 * [Задача](https://www.e-olymp.com/ru/problems/4827) на тему "К-ая порядковая статистика".
-* Тренировочный [контест](http://codeforces.com/group/EoN1ARqxJp/contest/209495).
+* Тренировочный [контест #1](http://codeforces.com/group/EoN1ARqxJp/contest/209495).
 * Продвинутый уровень: [Задача (в контесте номер K)](http://codeforces.com/gym/100257) на тему "К-ая порядковая статистика".
 
 ## Занятие 3. 13 октября 2016.
