@@ -19,6 +19,7 @@
 * [Задача о рюкзаке. Контест](http://informatics.mccme.ru/mod/statements/view.php?id=813)
 * [Задача поиска наибольшей возрастающей подпоследовательности](http://informatics.mccme.ru/mod/statements/view3.php?id=766&chapterid=205)
 * [Задача поиска наибольшей общей подпоследовательности](http://informatics.mccme.ru/mod/statements/view.php?id=766)
+* Тренировочный [контест #3](http://codeforces.com/group/EoN1ARqxJp/contest/209818).
 
 ## Занятие 5. 27 октября 2016.
 * Бинарный поиск.
