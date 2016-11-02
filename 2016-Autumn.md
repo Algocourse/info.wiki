@@ -10,9 +10,11 @@
 * Задача поиска наибольшей общей подпоследовательности.
 
 ### Задание: 
-*
-*
-*
+* [Одномерная динамика. Контест](http://informatics.mccme.ru/mod/statements/view.php?id=654)
+* [Двумерная динамика. Контест](http://informatics.mccme.ru/mod/statements/view.php?id=656)
+* [Задача о рюкзаке. Контест](http://informatics.mccme.ru/mod/statements/view.php?id=813)
+* [Задача поиска наибольшей возрастающей подпоследовательности](http://informatics.mccme.ru/mod/statements/view3.php?id=766&chapterid=205)
+* [Задача поиска наибольшей общей подпоследовательности](http://informatics.mccme.ru/mod/statements/view.php?id=766)
 
 ## Занятие 5. 27 октября 2016.
 * Бинарный поиск.
