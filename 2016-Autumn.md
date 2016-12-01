@@ -11,6 +11,7 @@
 
 ### Задание: 
 * [Набор базовых задач](http://informatics.mccme.ru/mod/statements/view.php?id=241) на реализацию Префикс и Z функций.
+* [Контест](http://codeforces.com/group/EoN1ARqxJp/contest/210372) на тему "Строки".
 
 ## Занятие 9. 24 ноября 2016.
 * Динамика на битмасках.
