@@ -7,8 +7,8 @@
 * Алгоритм Ахо-Корасик.
 
 ### Задание:
-* [Тематический контест на e-olymp. Бор. Задачи A, C, D](https://www.e-olymp.com/ru/contests/5692)
-* [Тематический контест на e-olymp. Ахо-Корасик. Задачи B](https://www.e-olymp.com/ru/contests/5692)
+* [Тематический контест на e-olymp. Бор. Задачи: A, C, D.](https://www.e-olymp.com/ru/contests/5692)
+* [Тематический контест на e-olymp. Ахо-Корасик. Задачи: B.](https://www.e-olymp.com/ru/contests/5692)
 
 ## Занятие 10. 1 декабря 2016.
 * Z функция строки.
