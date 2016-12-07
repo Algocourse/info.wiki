@@ -6,6 +6,7 @@
 * Бор (Trie).
 
 ### Задание:
+* [Тематический контест на e-olymp](https://www.e-olymp.com/ru/contests/5692)
 * [K. Поиск набора образцов](http://codeforces.com/gym/100133).
 
 ## Занятие 10. 1 декабря 2016.
