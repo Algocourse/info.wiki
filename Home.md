@@ -4,7 +4,8 @@
 
 
 # Домашняя страница курса
-**Занятия начнутся 22 сентября**
+**Занятия весеннего семестра начнутся 9 марта**
+* [2017 год. Весна.](https://github.com/Algocourse/info/wiki/2017-Spring)
 * [2016 год. Осень.](https://github.com/Algocourse/info/wiki/2016-Autumn)
 
 ***
