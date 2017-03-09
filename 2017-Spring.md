@@ -13,3 +13,4 @@
 * [Поиск в ширину](http://e-maxx.ru/algo/bfs).
 * [Поиск в глубину](http://e-maxx.ru/algo/dfs).
 * [Ахо-Корасик](https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1620).
+* [Тренировочный контест](http://codeforces.com/group/EoN1ARqxJp/contest/212394).
