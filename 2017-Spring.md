@@ -7,8 +7,9 @@
 * Поиск в ширину.
 * Поиск в глубину.
 * Дерево обхода в глубину.
-* Решение задач
+* Ахо-Корасик.
 
 ### Задание:
 * [Поиск в ширину](http://e-maxx.ru/algo/bfs).
 * [Поиск в глубину](http://e-maxx.ru/algo/dfs).
+* [Ахо-Корасик](https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1620).
