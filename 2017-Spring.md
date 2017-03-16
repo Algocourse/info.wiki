@@ -10,7 +10,7 @@
 * Задачи на Дейкстру - задача F и G из [тренировки](http://codeforces.ru/gym/100166).
 * Задача [Транспортировка](http://informatics.mccme.ru/mod/statements/view3.php?id=193&chapterid=1967).
 * Задача [Короткий путь](http://codeforces.com/gym/100812/problem/G).
-* задача [Пути и деревья](http://codeforces.com/contest/545/problem/E).
+* Задача [Пути и деревья](http://codeforces.com/contest/545/problem/E).
 
 ## Занятие 12. 9 марта 2017.
 * Графы. Основные понятия.
