@@ -14,13 +14,13 @@
 
 ## Занятие 12. 9 марта 2017.
 * Графы. Основные понятия.
-* Поиск в ширину.
-* Поиск в глубину.
+* [Поиск в ширину](http://e-maxx.ru/algo/bfs).
+* [Поиск в глубину](http://e-maxx.ru/algo/dfs).
 * Дерево обхода в глубину.
 * [Ахо-Корасик](https://neerc.ifmo.ru/wiki/index.php?title=%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC_%D0%90%D1%85%D0%BE-%D0%9A%D0%BE%D1%80%D0%B0%D1%81%D0%B8%D0%BA).
 
 ### Задание:
-* [Поиск в ширину](http://e-maxx.ru/algo/bfs).
-* [Поиск в глубину](http://e-maxx.ru/algo/dfs).
+* Поиск в глубину. [Задачи](http://informatics.mccme.ru/mod/statements/view.php?id=256).
+* Поиск в ширину. [Задачи](http://informatics.mccme.ru/mod/statements/view.php?id=255).
 * [Ахо-Корасик](https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1620).
 * [Тренировочный контест](http://codeforces.com/group/EoN1ARqxJp/contest/212394).
