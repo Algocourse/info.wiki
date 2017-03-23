@@ -9,7 +9,8 @@
 
 ### Задание:
 * Задачи С и D из [тренировки](http://codeforces.ru/gym/100166).
-* Задача A и B из [тренировки](http://codeforces.ru/gym/100232)
+* Задача A и B из [тренировки](http://codeforces.ru/gym/100232).
+* [Задача на Дейкстру](https://www.hackerearth.com/practice/algorithms/graphs/shortest-path-algorithms/practice-problems/algorithm/monk-and-hops/description/).
 
 ### Занятие 13. 16 марта 2017.
 * Разбор задач тренировочного контеста №4.
