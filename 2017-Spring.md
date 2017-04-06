@@ -7,7 +7,7 @@
 * Поиск мостов и точек сочленения.
 * Поиск компонент сильной связности. Конденсация графа.
 
-### Задание
+### Задание:
 * [Задача](http://informatics.mccme.ru/mod/statements/view3.php?id=256&chapterid=166#1) на топологическую сортировку.
 * [Задача](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=737) на поиск мостов
 * [Задача](https://www.e-olymp.com/ru/problems/1947) на построение конденсации графа.
