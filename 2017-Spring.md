@@ -16,6 +16,7 @@
 * Задача на применение [ДО](http://www.e-olimp.com/ru/problems/2941).
 * [Простое задание](http://codeforces.com/contest/558/problem/E).
 * Тренировки СПБГУ на ДО: [#1](http://codeforces.com/gym/100249), [#2](http://codeforces.com/gym/100093), [#3](http://codeforces.com/gym/100094).
+* [Количество](http://www.spoj.com/problems/DQUERY/) различных чисел на отрезке.
 
 ### Занятие 16. 6 апреля 2017.
 * Топологическая сортировка.
