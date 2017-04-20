@@ -2,6 +2,16 @@
 * Крайне рекомендуется на занятии иметь с собой ноутбук. Иначе Вам может не хватить свободных и работающих компьютеров.
 * [Разбор](https://github.com/Algocourse/spring2017-contests) контестов в виде нашего кода. Все вопросы по идеям решений можно задать во время занятий.
 
+### Занятие 18. 20 апреля 2017.
+* Наименьший общий предок.
+* [Метод двоичного подъёма](http://e-maxx.ru/algo/lca_simpler).
+* Sparce table.
+
+### Задание:
+* [Задача на реализацию](http://informatics.mccme.ru/moodle/mod/statements/view.php?chapterid=111796).
+* [Задача с переподвешиванием](http://informatics.mccme.ru/moodle/mod/statements/view.php?chapterid=111711).
+* [Задача E](http://codeforces.com/contest/609).
+* [Задача А](http://informatics.mccme.ru/mod/statements/view.php?id=597)
 
 ### Занятие 17. 13 апреля 2017.
 * Задача нахождения суммы на отрезке. Частичные суммы.
