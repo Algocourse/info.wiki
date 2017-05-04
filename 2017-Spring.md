@@ -12,7 +12,7 @@
 * [Задача на спуск в персистентном ДО](http://codeforces.com/contest/786/problem/C).
 
 ### Занятие 19. 4 мая 2017.
-* [Система непересекающихся множеств](http://e-maxx.ru/algo/dsu) (СНМ, DSU). Эвристики, используемые при реализации.
+* [Система непересекающихся множеств](http://e-maxx.ru/algo/dsu) (СНМ, DSU). Эвристики, используемые при реализации. [Конспект от ИТМО](http://neerc.ifmo.ru/wiki/index.php?title=%D0%A1%D0%9D%D0%9C_(%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F_%D1%81_%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E_%D0%BB%D0%B5%D1%81%D0%B0_%D0%BA%D0%BE%D1%80%D0%BD%D0%B5%D0%B2%D1%8B%D1%85_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8C%D0%B5%D0%B2)).
 * Минимальное остовное дерево. Алгоритмы построения.
 * Алгоритм [Прима](http://e-maxx.ru/algo/mst_prim).
 * Алгоритм [Крускала](http://e-maxx.ru/algo/mst_kruskal_with_dsu).
