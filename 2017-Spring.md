@@ -19,6 +19,7 @@
 
 ### Задание:
 * Комплект задач [#1](http://informatics.mccme.ru/mod/statements/view.php?id=261) и [#2](http://informatics.mccme.ru/mod/statements/view.php?id=567).
+* [Задача на слияние множеств](http://codeforces.com/contest/739/problem/B).
 
 
 ### Занятие 18. 27 апреля 2017.
