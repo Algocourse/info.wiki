@@ -9,6 +9,7 @@
 ### Задание:
 * [Задача на поиск подстроки в строке](http://informatics.mccme.ru/mod/statements/view3.php?id=241&chapterid=99).
 * [Задача на хеширование](http://codeforces.com/problemset/problem/514/C?locale=ru).
+* [Задача на csacademy](https://csacademy.com/contest/round-20/task/palindromic-concatenation/).
 
 ### Занятие 20. 11 мая 2017.
 * Персистентные структуры данных.
