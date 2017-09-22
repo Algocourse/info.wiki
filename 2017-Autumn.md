@@ -8,4 +8,5 @@
 * Ознакомление с С++.
 * Пример решения задачи на языке С++.
 
-### Ознакомительный [контест](http://codeforces.com/group/EoN1ARqxJp/contest/215888).
+### Задание:
+* Ознакомительный [контест](http://codeforces.com/group/EoN1ARqxJp/contest/215888).
