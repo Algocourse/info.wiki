@@ -1,6 +1,12 @@
 **Занятия проходят по пятницам в аудитории В-416. Время: 16:30.**
 * Крайне рекомендуется на занятии иметь с собой ноутбук.
 
+## Занятие 6. 4 ноября 2017.
+* Не будет проводиться в связи с праздником
+
+### Задание
+* [Тренировочный контест 2017-2018 №2](http://codeforces.com/group/EoN1ARqxJp/contest/217075).
+
 ## Занятие 5. 27 октября 2017.
 * [Сортировки](http://neerc.ifmo.ru/wiki/index.php?title=%D0%A1%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8).
 * Квадратичные сортировки. Сортировка [вставками](http://neerc.ifmo.ru/wiki/index.php?title=%D0%A1%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%D0%BC%D0%B8), [пузырьком](http://neerc.ifmo.ru/wiki/index.php?title=%D0%A1%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%BF%D1%83%D0%B7%D1%8B%D1%80%D1%8C%D0%BA%D0%BE%D0%BC), [выбором](http://neerc.ifmo.ru/wiki/index.php?title=%D0%A1%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%BE%D0%BC).
