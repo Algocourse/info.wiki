@@ -1,8 +1,8 @@
-# Занятия осеннего семестра перенесены на субботу 12-00 в аудиторию В-115
+# Занятия весеннего семестра проходят по субботам в 12-45 в аудитории В-411
 
 # Домашняя страница курса
-**Занятия осеннего семестра начались 22 сентября**
-* [2017 год. Осень.](https://github.com/Algocourse/info/wiki/2017-Autumn)
+**Занятия осеннего семестра начались 27 февраля**
+* [2018 год. Весна.](https://github.com/Algocourse/info/wiki/2018-Spring)
 
 # 4 октября 2017 года состоялся Кубок НИЯУ МИФИ 2017. Поздравляем [победителей](https://github.com/Algocourse/info/wiki/%D0%9A%D1%83%D0%B1%D0%BE%D0%BA-%D0%9D%D0%98%D0%AF%D0%A3-%D0%9C%D0%98%D0%A4%D0%98-2017).
 
@@ -40,3 +40,4 @@
 * [2016 год. Весна.](https://github.com/Algocourse/info/wiki/2016-Spring-Advanced)
 * [2016 год. Осень.](https://github.com/Algocourse/info/wiki/2016-Autumn)
 * [2017 год. Весна.](https://github.com/Algocourse/info/wiki/2017-Spring)
+* [2017 год. Осень.](https://github.com/Algocourse/info/wiki/2017-Autumn)
