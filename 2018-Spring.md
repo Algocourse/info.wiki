@@ -2,8 +2,8 @@
 * Необходимо на занятии иметь с собой ноутбук.
 
 ### Занятие 14. 24 февраля 2018.
-* Поиск кратчайшего пути во взвешенном графе с неотрицательными ребрами. [Алгоритм Дейкстры](http://e-maxx.ru/algo/dijkstra_sparse).
-* Поиск кратчайшего пути во взвешенном графе. [Алгоритм Форда-Беллмана](http://e-maxx.ru/algo/ford_bellman)
+* Поиск кратчайшего пути во взвешенном графе с неотрицательными ребрами. [Алгоритм Дейкстры](http://e-maxx.ru/algo/dijkstra_sparse). [Конспект](http://neerc.ifmo.ru/wiki/index.php?title=%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC_%D0%94%D0%B5%D0%B9%D0%BA%D1%81%D1%82%D1%80%D1%8B).
+* Поиск кратчайшего пути во взвешенном графе. [Алгоритм Форда-Беллмана](http://e-maxx.ru/algo/ford_bellman). [Конспект](http://neerc.ifmo.ru/wiki/index.php?title=%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC_%D0%A4%D0%BE%D1%80%D0%B4%D0%B0-%D0%91%D0%B5%D0%BB%D0%BB%D0%BC%D0%B0%D0%BD%D0%B0).
 * Поиск цикла отрицательного веса алгоритмом Форда-Беллмана.
 
 ### Задание:
@@ -17,10 +17,10 @@
 
 ## Занятие 13. 17 февраля 2018.
 * Графы. Основные понятия.
-* [Поиск в ширину](http://e-maxx.ru/algo/bfs).
-* [Поиск в глубину](http://e-maxx.ru/algo/dfs).
+* [Поиск в ширину](http://e-maxx.ru/algo/bfs). [Конспект](http://neerc.ifmo.ru/wiki/index.php?title=%D0%9E%D0%B1%D1%85%D0%BE%D0%B4_%D0%B2_%D1%88%D0%B8%D1%80%D0%B8%D0%BD%D1%83).
+* [Поиск в глубину](http://e-maxx.ru/algo/dfs). [Конспект](http://neerc.ifmo.ru/wiki/index.php?title=%D0%9E%D0%B1%D1%85%D0%BE%D0%B4_%D0%B2_%D0%B3%D0%BB%D1%83%D0%B1%D0%B8%D0%BD%D1%83,_%D1%86%D0%B2%D0%B5%D1%82%D0%B0_%D0%B2%D0%B5%D1%80%D1%88%D0%B8%D0%BD).
 * Дерево обхода в глубину.
-* Топологическая сортировка графа.
+* [Топологическая сортировка графа](http://neerc.ifmo.ru/wiki/index.php?title=%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B0_%D0%B2_%D0%B3%D0%BB%D1%83%D0%B1%D0%B8%D0%BD%D1%83_%D0%B4%D0%BB%D1%8F_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9_%D1%81%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8).
 
 
 ### Задание:
