@@ -1,6 +1,16 @@
 **Занятия проходят по субботам в аудитории В-411. Время: 12:45.**
 * Необходимо на занятии иметь с собой ноутбук.
 
+### Занятие 16. 17 марта 2018.
+* Поиск компонент сильной связности. Конденсация графа.
+* Наименьший общий предок.
+* [Метод двоичного подъёма](http://e-maxx.ru/algo/lca_simpler). [Конспект от ИТМО](https://neerc.ifmo.ru/wiki/index.php?title=%D0%9C%D0%B5%D1%82%D0%BE%D0%B4_%D0%B4%D0%B2%D0%BE%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%B4%D1%8A%D0%B5%D0%BC%D0%B0).
+
+### Задание:
+* [Задача](https://www.e-olymp.com/ru/problems/1947) на построение конденсации графа.
+* [Задача на реализацию](http://informatics.mccme.ru/moodle/mod/statements/view.php?chapterid=111796).
+* [Задача с переподвешиванием](http://informatics.mccme.ru/moodle/mod/statements/view.php?chapterid=111711).
+
 ### Занятие 15. 3 марта 2018.
 * Нахождение кратчайших путей между всеми парами вершин. [Алгоритм](http://e-maxx.ru/algo/floyd_warshall_algorithm) Флойда-Уоршелла.
 * Поиск мостов и точек сочленения. [Алгоритм](http://neerc.ifmo.ru/wiki/index.php?title=%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B0_%D0%B2_%D0%B3%D0%BB%D1%83%D0%B1%D0%B8%D0%BD%D1%83_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%BE%D0%B8%D1%81%D0%BA%D0%B0_%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D0%B2) с использованием DFS.
