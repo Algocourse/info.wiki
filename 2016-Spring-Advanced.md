@@ -48,7 +48,7 @@
 * [Задачка на функцию Шпрага-Гранди](http://codeforces.com/contest/603/problem/C).
 
 ### Занятие 5. 18 марта 2016.
-* Sparce table.
+* Sparse table.
 * [Задача А](http://informatics.mccme.ru/mod/statements/view.php?id=597)
 * Решаем контест [Codeforces Educational Round 3](http://codeforces.com/contest/609)
 
