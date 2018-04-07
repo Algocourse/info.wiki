@@ -1,6 +1,14 @@
 **Занятия проходят по субботам в аудитории В-411. Время: 12:45.**
 * Необходимо на занятии иметь с собой ноутбук.
 
+### Занятие 19. 7 апреля 2018.
+* [Sparce table](https://neerc.ifmo.ru/wiki/index.php?title=%D0%A0%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5_RMQ_%D1%81_%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E_%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D1%8B).
+* [Дерево Фенвика](http://neerc.ifmo.ru/wiki/index.php?title=%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%BE_%D0%A4%D0%B5%D0%BD%D0%B2%D0%B8%D0%BA%D0%B0).
+
+### Задание:
+* [Задача](http://informatics.mccme.ru/mod/statements/view.php?id=597) на Sparce table
+* [Задача](https://www.e-olymp.com/ru/problems/2941) на дерево Фенвика
+
 ### Занятие 18. 31 марта 2018.
 * [Система непересекающихся множеств](http://e-maxx.ru/algo/dsu) (СНМ, DSU). Эвристики, используемые при реализации. [Конспект от ИТМО](http://neerc.ifmo.ru/wiki/index.php?title=%D0%A1%D0%9D%D0%9C_(%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F_%D1%81_%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E_%D0%BB%D0%B5%D1%81%D0%B0_%D0%BA%D0%BE%D1%80%D0%BD%D0%B5%D0%B2%D1%8B%D1%85_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8C%D0%B5%D0%B2)).
 * Минимальное остовное дерево. Алгоритмы построения.
