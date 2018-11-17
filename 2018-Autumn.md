@@ -7,6 +7,7 @@
 
 ### Задание: 
 * [Набор базовых задач](http://informatics.mccme.ru/mod/statements/view.php?id=241) на реализацию Префикс и Z функций.
+* [Тренировочный контест](http://codeforces.com/group/EoN1ARqxJp/contest/233156).
 
 ## Занятие 7. 10 ноября 2018.
 * [Бинарный поиск](neerc.ifmo.ru/wiki/index.php?title=Целочисленный_двоичный_поиск).
