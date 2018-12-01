@@ -16,7 +16,7 @@
 
 ### Задание: 
 * [Задачи с прошлого контеста](http://codeforces.com/group/EoN1ARqxJp/contest/210220) на тему "Динамика по битмаскам".
-* [Тренировочный контест](http://codeforces.com/gym/234036).
+* [Тренировочный контест](http://codeforces.com/group/EoN1ARqxJp/contest/234036).
 
 ## Занятие 9. 24 ноября 2018.
 * [Бор](https://neerc.ifmo.ru/wiki/index.php?title=%D0%91%D0%BE%D1%80) (Trie).
