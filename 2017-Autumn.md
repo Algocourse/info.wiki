@@ -8,6 +8,7 @@
 ### Задание:
 * [Тематический контест на e-olymp. Бор. Все задачи](https://www.e-olymp.com/ru/contests/5692).
 * [Ахо-Корасик](https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1620).
+* [Тренировочный контест](http://codeforces.com/gym/234037).
 
 ## Занятие 11. 9 декабря 2017.
 * Динамика на битмасках.
