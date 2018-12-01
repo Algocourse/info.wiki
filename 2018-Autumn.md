@@ -17,6 +17,7 @@
 
 ### Задание: 
 * [Задачи с прошлого контеста](http://codeforces.com/group/EoN1ARqxJp/contest/210220) на тему "Динамика по битмаскам".
+* [Задачи на рюкзак](https://informatics.msk.ru/mod/statements/view3.php?id=813&chapterid=3090).
 * [Тренировочный контест](http://codeforces.com/group/EoN1ARqxJp/contest/234036).
 
 ## Занятие 9. 24 ноября 2018.
