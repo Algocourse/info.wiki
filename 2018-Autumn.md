@@ -8,6 +8,7 @@
 ### Задание:
 * [Тематический контест на e-olymp. Бор. Все задачи](https://www.e-olymp.com/ru/contests/5692).
 * [Ахо-Корасик](https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1620).
+* [Тренировочный контест](http://codeforces.com/group/EoN1ARqxJp/contest/234037).
 
 ## Занятие 10. 1 декабря 2018.
 * [Задача о рюкзаке](http://neerc.ifmo.ru/wiki/index.php?title=%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0_%D0%BE_%D1%80%D1%8E%D0%BA%D0%B7%D0%B0%D0%BA%D0%B5).
