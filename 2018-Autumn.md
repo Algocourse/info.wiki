@@ -1,6 +1,14 @@
 **Занятия проходят по субботам в аудитории В-416. Время: 16:15.**
 * Крайне рекомендуется на занятии иметь с собой ноутбук.
 
+### Занятие 12. 16 декабря 2017.
+* Дополнение про динамику на битмасках. [Перебор всех подмасок](http://www.e-maxx-ru.1gb.ru/algo/all_submasks).
+* [Ахо-Корасик](https://neerc.ifmo.ru/wiki/index.php?title=%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC_%D0%90%D1%85%D0%BE-%D0%9A%D0%BE%D1%80%D0%B0%D1%81%D0%B8%D0%BA).
+
+### Задание:
+* [Тематический контест на e-olymp. Бор. Все задачи](https://www.e-olymp.com/ru/contests/5692).
+* [Ахо-Корасик](https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1620).
+
 ## Занятие 10. 1 декабря 2018.
 * [Задача о рюкзаке](http://neerc.ifmo.ru/wiki/index.php?title=%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0_%D0%BE_%D1%80%D1%8E%D0%BA%D0%B7%D0%B0%D0%BA%D0%B5).
 * Динамика на битмасках.
