@@ -14,7 +14,6 @@
 * Задача [Транспортировка](http://informatics.mccme.ru/mod/statements/view3.php?id=193&chapterid=1967).
 * Задача [Короткий путь](http://codeforces.com/gym/100812/problem/G).
 * Задача [Пути и деревья](http://codeforces.com/contest/545/problem/E).
-* [Тренировочный контест](http://codeforces.com/group/EoN1ARqxJp/contest/212528).
 
 ## Занятие 1 (Дополнительное). 17 февраля 2019.
 * [Контест](http://codeforces.com/group/EoN1ARqxJp/contest/238720).
