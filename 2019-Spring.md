@@ -10,8 +10,6 @@
 * Задача A и B из [тренировки](http://codeforces.ru/gym/100232).
 * Задачи A из [тренировки](http://codeforces.ru/gym/100166).
 * Задача C из [тренировки](http://codeforces.ru/gym/100232).
-* [Задача](http://informatics.mccme.ru/mod/statements/view3.php?id=256&chapterid=166#1) на топологическую сортировку.
-* [Задача](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=737) на поиск мостов
 
 ## Занятие 2. 23 февраля 2019.
 * Графы. Основные понятия.
