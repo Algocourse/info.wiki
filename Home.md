@@ -31,15 +31,3 @@
 3. Принять приглашение в группу (справа вверху появится уведомление).
 
 Желательно написать нам в телеграмм/почту, т.к. личные сообщения на КФ мы проверяем редко
-
-***
-### Архив
-* [2014 год. Осень.](https://github.com/Algocourse/info/wiki/2014-Autumn) 
-* [2015 год. Весна.](https://github.com/Algocourse/info/wiki/2015-Spring) 
-* [2015 год. Базовая группа. Осень.](https://github.com/Algocourse/info/wiki/2015-Autumn-Basic)
-* [2015 год. Продвинутая группа. Осень.](https://github.com/Algocourse/info/wiki/2015-Autumn-Advanced)
-* [2016 год. Весна.](https://github.com/Algocourse/info/wiki/2016-Spring-Advanced)
-* [2016 год. Осень.](https://github.com/Algocourse/info/wiki/2016-Autumn)
-* [2017 год. Весна.](https://github.com/Algocourse/info/wiki/2017-Spring)
-* [2017 год. Осень.](https://github.com/Algocourse/info/wiki/2017-Autumn)
-* [2018 год. Весна.](https://github.com/Algocourse/info/wiki/2018-Spring)
