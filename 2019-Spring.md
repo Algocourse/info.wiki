@@ -8,7 +8,7 @@
 ### Задание:
 * [Задача](http://informatics.mccme.ru/mod/statements/view3.php?id=256&chapterid=166#1) на топологическую сортировку.
 * [Задача](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=737) на поиск мостов.
-* [Задача](https://acmp.ru/index.asp?main=task&id_task=366).
+* [Задача](https://acmp.ru/index.asp?main=task&id_task=366) на Meet-in-the-middle.
 
 ### Занятие 3. 2 марта 2019.
 * Нахождение кратчайших путей между всеми парами вершин. [Алгоритм](http://e-maxx.ru/algo/floyd_warshall_algorithm) Флойда-Уоршелла.
