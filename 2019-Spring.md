@@ -3,10 +3,12 @@
 ### Занятие 4. 9 марта 2019.
 * Поиск мостов и точек сочленения. [Алгоритм](http://neerc.ifmo.ru/wiki/index.php?title=%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B0_%D0%B2_%D0%B3%D0%BB%D1%83%D0%B1%D0%B8%D0%BD%D1%83_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%BE%D0%B8%D1%81%D0%BA%D0%B0_%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D0%B2) с использованием DFS.
 * [Топологическая сортировка графа](http://neerc.ifmo.ru/wiki/index.php?title=%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B0_%D0%B2_%D0%B3%D0%BB%D1%83%D0%B1%D0%B8%D0%BD%D1%83_%D0%B4%D0%BB%D1%8F_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9_%D1%81%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8).
+* Идея [Meet-in-the-middle](http://neerc.ifmo.ru/wiki/index.php?title=Meet-in-the-middle).
 
 ### Задание:
 * [Задача](http://informatics.mccme.ru/mod/statements/view3.php?id=256&chapterid=166#1) на топологическую сортировку.
-* [Задача](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=737) на поиск мостов
+* [Задача](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=737) на поиск мостов.
+* [Задача](https://acmp.ru/index.asp?main=task&id_task=366).
 
 ### Занятие 3. 2 марта 2019.
 * Нахождение кратчайших путей между всеми парами вершин. [Алгоритм](http://e-maxx.ru/algo/floyd_warshall_algorithm) Флойда-Уоршелла.
