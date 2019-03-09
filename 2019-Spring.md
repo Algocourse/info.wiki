@@ -16,6 +16,7 @@
 ### Задание:
 * Задачи A, С и D из [тренировки](http://codeforces.ru/gym/100166).
 * Задача A, B и C из [тренировки](http://codeforces.ru/gym/100232).
+* [Контест](http://codeforces.com/group/EoN1ARqxJp/contest/239724).
 
 ## Занятие 2. 23 февраля 2019.
 * Графы. Основные понятия.
