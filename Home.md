@@ -19,7 +19,7 @@
 
 ***
 ### Прочая информация
-1. Адреса для связи diplaysuper@gmail.com и elshiko94@gmail.com
+1. Для связи можно использовать ЛС этих людей (телеграм): @elshiko, @shjfromsozo и @diplay_super. Или чат из пункта 2 (предпочтительный вариант)
 2. [Чат в телеграме](https://t.me/joinchat/DgSCpkYClb43viRHQjCYGg)
 3. [Полезные материалы](https://github.com/Algocourse/info/wiki/%D0%9F%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B)
 4. [Быстрый старт](https://github.com/Algocourse/info/wiki/Quick-start-in-%22competitive-programming-CPlusPlus%22) в написании кода на c++ в спортивном программировании.
@@ -29,4 +29,4 @@
 
 1. Зарегистрироваться на сайте [Codeforces](codeforces.com). 
 2. Подать запрос на вступление в [группу](https://codeforces.com/group/EoN1ARqxJp/contests).
-Если долго никто не подтверждает, то можно обратиться в чат, указанный выше. Для надёжности призвать Левона(@diplay_super) или Александра (@elshiko). Другие виды связи менее предпочтительны.
+Если долго никто не подтверждает, то можно обратиться в чат, указанный выше. Для надёжности призвать Левона(@diplay_super), Александра (@elshiko) или Дмитрия(@shjfromsozo). Другие виды связи менее предпочтительны и здесь не заявлены.
