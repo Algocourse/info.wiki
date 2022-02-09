@@ -3,7 +3,7 @@
 ***
 
 # Домашняя страница курса
-**Занятия [Весеннего семестра](https://github.com/Algocourse/info/wiki/2021:2022-Spring) начнутся 12 фераля**. Все вопросы можно (даже нужно!) обсуждать в [телеграмм-чате](https://t.me/joinchat/DgSCpkYClb43viRHQjCYGg). Весенний семестр продолжает **[осенний семестр](https://github.com/Algocourse/info/wiki/2021:2022-Autumn).
+**Занятия [Весеннего семестра](https://github.com/Algocourse/info/wiki/2021:2022-Spring) начнутся 12 фераля**. Все вопросы можно (даже нужно!) обсуждать в [телеграмм-чате](https://t.me/joinchat/DgSCpkYClb43viRHQjCYGg). Весенний семестр продолжает **[осенний семестр](https://github.com/Algocourse/info/wiki/2021:2022-Autumn)**.
 
 ## 22 октября состоялся [Кубок НИЯУ МИФИ 2021](https://github.com/Algocourse/info/wiki/%D0%9A%D1%83%D0%B1%D0%BE%D0%BA-%D0%9D%D0%98%D0%AF%D0%A3-%D0%9C%D0%98%D0%A4%D0%98-2021).
 
